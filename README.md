@@ -2,51 +2,45 @@
      JOSHUA GREG COLACO
 ========================= -->
 
-<h1 align="center">Hi 👋, I'm Joshua Greg Colaco</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0f172a,50:2563eb,100:7c3aed&text=Joshua%20Greg%20Colaco&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20•%20AI%20Engineer%20•%20ECE%20Student&descAlignY=60&descSize=18" />
+</p>
 
 <h3 align="center">
-Full-Stack Developer • AI Engineer • Electronics & Computer Engineering Student
+Building Intelligent Software • AI Systems • Computer Vision Solutions • Embedded Technologies • Virtual Reality Experiences
 </h3>
 
 <p align="center">
-Building intelligent software, AI-powered applications, embedded systems, computer vision solutions, and immersive virtual reality experiences.
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence;Full-Stack+Development;Computer+Vision;Embedded+Systems;Virtual+Reality;Generative+AI;Software+Engineering" />
 </p>
 
 <p align="center">
-  <a href="mailto:joshuacolaco321@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 
-  <a href="https://www.linkedin.com/in/joshua-colaco-b8927325a">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<a href="mailto:joshuacolaco321@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <a href="https://github.com/joshua14134">
-    <img src="https://img.shields.io/github/followers/joshua14134?style=for-the-badge"/>
-  </a>
+<a href="https://www.linkedin.com/in/joshua-colaco-b8927325a">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/joshua14134">
+<img src="https://img.shields.io/github/followers/joshua14134?style=for-the-badge&logo=github"/>
+</a>
+
 </p>
 
 ---
 
-## 💫 About Me
+# 💫 About Me
 
-Electronics & Computer Engineering student passionate about building innovative technology solutions that combine software and hardware to solve real-world problems.
+Electronics & Computer Engineering student passionate about creating intelligent solutions through Artificial Intelligence, Full-Stack Development, Computer Vision, Embedded Systems, and Virtual Reality.
 
-I enjoy working across multiple domains including:
-
-- Artificial Intelligence & Generative AI
-- Full-Stack Web Development
-- Computer Vision
-- Embedded Systems & IoT
-- Virtual Reality Development
-- Software Engineering
-- Cloud Technologies
-
-Currently focused on developing production-ready applications, intelligent systems, and scalable software solutions while continuously exploring emerging technologies.
+I enjoy building production-ready applications, AI-powered platforms, immersive VR experiences, and smart embedded systems that solve real-world challenges.
 
 ---
 
-## 🚀 Professional Snapshot
+# 🚀 Professional Snapshot
 
 <div align="center">
 
@@ -58,14 +52,14 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 🎯 Areas of Interest
+# 🎯 Areas of Interest
 
 - Artificial Intelligence
 - Generative AI
 - Machine Learning
 - Computer Vision
-- Full-Stack Development
 - Software Engineering
+- Full-Stack Development
 - Embedded Systems
 - Internet of Things (IoT)
 - Virtual Reality
@@ -75,101 +69,92 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### Programming Languages
+## Languages
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=js,ts,python,php,c,cpp" />
 </p>
 
-### Frontend Development
+## Frontend
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
 </p>
 
-### Backend Development
+## Backend
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
-### Database & ORM
+## Database
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-- Prisma ORM
+### ORM
 
-### Artificial Intelligence & Machine Learning
+```txt
+Prisma ORM
+```
 
-- Google Gemini AI
-- OpenAI
-- Groq
-- Large Language Models (LLMs)
-- Machine Learning
-- Prompt Engineering
-- Computer Vision
-- YOLOv8
-- OpenCV
-- Generative AI
+## Artificial Intelligence & Machine Learning
 
-### Embedded Systems & IoT
+```txt
+Google Gemini AI
+OpenAI
+Groq
+Large Language Models (LLMs)
+Machine Learning
+Generative AI
+Prompt Engineering
+YOLOv8
+OpenCV
+Computer Vision
+```
 
-<p>
-<img src="https://skillicons.dev/icons?i=arduino" />
-</p>
+## Embedded Systems & IoT
 
-- ESP32-CAM
-- Embedded C
-- IoT Development
-- Bluetooth Communication
-- Sensor Integration
+```txt
+ESP32-CAM
+Arduino
+Embedded C
+Bluetooth Communication
+Sensor Integration
+IoT Development
+```
 
-### Virtual Reality Development
+## Virtual Reality Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=unity" />
-</p>
+```txt
+Unity 3D
+XR Interaction Toolkit
+C#
+3D Simulation
+VR Development
+```
 
-- XR Interaction Toolkit
-- Virtual Reality Development
-- 3D Simulation
-- C#
+## Cloud & Deployment
 
-### Cloud & Deployment
+```txt
+Railway
+Vercel
+REST APIs
+Production Deployment
+```
 
-<p>
-<img src="https://skillicons.dev/icons?i=vercel,netlify" />
-</p>
+## Developer Tools
 
-- Railway
-- REST APIs
-- Production Deployment
-
-### Developer Tools
-
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
 </p>
 
-### Additional Technologies
-
-- API Integration
-- Authentication Systems
-- Database Design
-- Software Testing
-- Responsive Design
-- UI/UX Design
-- Data Analytics
-- Alteryx
-- System Design
-
 ---
 
-## 💼 Experience
+# 💼 Experience
 
 ### Research & Development Test Laboratory Intern
 **IFB Washing Machine Plant, Verna**
@@ -177,7 +162,7 @@ Currently focused on developing production-ready applications, intelligent syste
 - Conducted durability testing and product validation
 - Performed vibration and load testing
 - Assisted quality compliance procedures
-- Worked with industrial testing environments
+- Worked in industrial R&D environments
 
 ### Google Generative AI Internship
 
@@ -201,7 +186,7 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 🏆 Certifications
+# 🏆 Certifications
 
 - Machine Learning Operations (MLOps) for Generative AI
 - Google Prompt Design in Vertex AI
@@ -211,7 +196,7 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 📈 GitHub Statistics
+# 📈 GitHub Analytics
 
 <p align="center">
 
@@ -229,7 +214,7 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 📊 Contribution Activity
+# 📊 Contribution Activity
 
 <p align="center">
 
@@ -239,29 +224,29 @@ Currently focused on developing production-ready applications, intelligent syste
 
 ---
 
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
+- AI Agents
 - Advanced Generative AI
 - Cloud Architecture
 - System Design
 - Scalable Backend Systems
 - Advanced Computer Vision
-- AI Agent Development
 
 ---
 
-## 🤝 Open To
+# 🤝 Open To
 
-- Software Engineering Opportunities
-- AI Engineering Opportunities
+- Software Engineering Roles
+- AI Engineering Roles
+- Full-Stack Development Opportunities
 - Open Source Contributions
-- Full-Stack Development Projects
-- Computer Vision Projects
 - Research & Innovation Projects
+- Computer Vision Projects
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
 📧 **Email:** joshuacolaco321@gmail.com
 
@@ -273,8 +258,12 @@ Currently focused on developing production-ready applications, intelligent syste
 
 <div align="center">
 
-### Engineering Intelligent Solutions For Real-World Impact
+## Engineering Intelligent Solutions For Real-World Impact
 
-Artificial Intelligence • Full-Stack Development • Computer Vision • Embedded Systems • Virtual Reality
+Artificial Intelligence • Software Engineering • Computer Vision • Embedded Systems • Virtual Reality
 
 </div>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=120&section=footer"/>
+</p>
