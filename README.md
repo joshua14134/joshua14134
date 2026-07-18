@@ -154,37 +154,6 @@ Production Deployment
 
 ---
 
-# 💼 Experience
-
-### Research & Development Test Laboratory Intern
-**IFB Washing Machine Plant, Verna**
-
-- Conducted durability testing and product validation
-- Performed vibration and load testing
-- Assisted quality compliance procedures
-- Worked in industrial R&D environments
-
-### Google Generative AI Internship
-
-- Developed AI-powered applications
-- Worked with Generative AI technologies
-- Explored NLP and Machine Learning workflows
-
-### EduSkills Foundation
-
-- Data Analytics
-- Workflow Automation
-- Alteryx Development
-- Business Insights
-
-### Edunet Foundation
-
-- Large Language Models
-- Predictive Analytics
-- Data Visualization
-- AI-driven Insights
-
----
 
 # 🏆 Certifications
 
