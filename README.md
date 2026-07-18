@@ -1,3 +1,7 @@
+<!-- =========================
+     JOSHUA GREG COLACO
+========================= -->
+
 <h1 align="center">Hi 👋, I'm Joshua Greg Colaco</h1>
 
 <h3 align="center">
@@ -5,70 +9,73 @@ Full-Stack Developer • AI Engineer • Electronics & Computer Engineering Stud
 </h3>
 
 <p align="center">
-Passionate about building intelligent systems that combine Software Engineering, Artificial Intelligence, Computer Vision, Embedded Systems, and Virtual Reality.
+Building intelligent software, AI-powered applications, embedded systems, computer vision solutions, and immersive virtual reality experiences.
 </p>
 
 <p align="center">
-  <a href="https://github.com/joshua14134">
-    <img src="https://img.shields.io/github/followers/joshua14134?label=Followers&style=for-the-badge" />
+  <a href="mailto:joshuacolaco321@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+
+  <a href="https://www.linkedin.com/in/joshua-colaco-b8927325a">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
   <a href="https://github.com/joshua14134">
-    <img src="https://img.shields.io/github/stars/joshua14134?affiliations=OWNER&style=for-the-badge" />
+    <img src="https://img.shields.io/github/followers/joshua14134?style=for-the-badge"/>
   </a>
 </p>
 
 ---
 
-# 💫 About Me
+## 💫 About Me
 
-I am an Electronics & Computer Engineering student with a strong passion for developing innovative technology solutions that solve real-world problems.
+Electronics & Computer Engineering student passionate about building innovative technology solutions that combine software and hardware to solve real-world problems.
 
-My work spans across:
+I enjoy working across multiple domains including:
 
 - Artificial Intelligence & Generative AI
 - Full-Stack Web Development
 - Computer Vision
 - Embedded Systems & IoT
 - Virtual Reality Development
-- Cloud Technologies
 - Software Engineering
+- Cloud Technologies
 
-I enjoy transforming ideas into production-ready applications while continuously exploring emerging technologies and industry best practices.
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="mailto:joshuacolaco321@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/joshua-colaco-b8927325a">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/joshua14134">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
+Currently focused on developing production-ready applications, intelligent systems, and scalable software solutions while continuously exploring emerging technologies.
 
 ---
 
-# 🚀 Current Focus
+## 🚀 Professional Snapshot
 
-- Building Full-Stack Web Applications
-- Developing AI-Powered Solutions
-- Exploring Generative AI & LLM Applications
-- Computer Vision & Intelligent Systems
-- Embedded Systems & IoT Development
-- Virtual Reality Experiences using Unity
+<div align="center">
+
+| Experience | Projects | Technologies | Certifications |
+|------------|-----------|-------------|---------------|
+| 4+ Internships | 7+ Projects | 15+ Technologies | 5+ Certifications |
+
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Generative AI
+- Machine Learning
+- Computer Vision
+- Full-Stack Development
+- Software Engineering
+- Embedded Systems
+- Internet of Things (IoT)
+- Virtual Reality
+- Cloud Computing
+- System Design
+- Human Computer Interaction
+
+---
+
+## 🛠️ Tech Stack
 
 ### Programming Languages
 
@@ -79,7 +86,7 @@ I enjoy transforming ideas into production-ready applications while continuously
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
 </p>
 
 ### Backend Development
@@ -94,60 +101,96 @@ I enjoy transforming ideas into production-ready applications while continuously
 <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-Prisma ORM
+- Prisma ORM
 
-### AI & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 - Google Gemini AI
+- OpenAI
+- Groq
 - Large Language Models (LLMs)
+- Machine Learning
+- Prompt Engineering
+- Computer Vision
 - YOLOv8
 - OpenCV
-- Machine Learning
-- Computer Vision
+- Generative AI
 
-### Embedded Systems
+### Embedded Systems & IoT
+
+<p>
+<img src="https://skillicons.dev/icons?i=arduino" />
+</p>
 
 - ESP32-CAM
-- Arduino
-- IoT Development
 - Embedded C
+- IoT Development
+- Bluetooth Communication
+- Sensor Integration
 
-### Virtual Reality
+### Virtual Reality Development
 
-- Unity 3D
+<p>
+<img src="https://skillicons.dev/icons?i=unity" />
+</p>
+
 - XR Interaction Toolkit
+- Virtual Reality Development
+- 3D Simulation
 - C#
 
-### Tools & Platforms
+### Cloud & Deployment
+
+<p>
+<img src="https://skillicons.dev/icons?i=vercel,netlify" />
+</p>
+
+- Railway
+- REST APIs
+- Production Deployment
+
+### Developer Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
 </p>
 
+### Additional Technologies
+
+- API Integration
+- Authentication Systems
+- Database Design
+- Software Testing
+- Responsive Design
+- UI/UX Design
+- Data Analytics
+- Alteryx
+- System Design
+
 ---
 
-# 💼 Experience
+## 💼 Experience
 
 ### Research & Development Test Laboratory Intern
 **IFB Washing Machine Plant, Verna**
 
-- Conducted durability testing and performance validation
-- Assisted in vibration and load testing procedures
-- Worked with industrial quality assurance methodologies
-- Supported product validation and compliance testing
+- Conducted durability testing and product validation
+- Performed vibration and load testing
+- Assisted quality compliance procedures
+- Worked with industrial testing environments
 
 ### Google Generative AI Internship
 
 - Developed AI-powered applications
-- Worked with Generative AI tools and workflows
-- Explored NLP and Machine Learning applications
+- Worked with Generative AI technologies
+- Explored NLP and Machine Learning workflows
 
 ### EduSkills Foundation
 
 - Data Analytics
 - Workflow Automation
 - Alteryx Development
-- Business Intelligence
+- Business Insights
 
 ### Edunet Foundation
 
@@ -158,69 +201,7 @@ Prisma ORM
 
 ---
 
-# 🚀 Featured Projects
-
-## 🚗 Goa Luxe – Luxury Car Rental Platform
-
-Full-Stack luxury car rental platform featuring:
-
-- AI Travel Concierge
-- Secure Authentication
-- Fleet Management
-- Booking System
-- Admin Dashboard
-- Dynamic Pricing
-
-**Tech:** React, TypeScript, Express.js, Prisma ORM, MySQL
-
----
-
-## 🤖 AI Chatbot Platform
-
-Modern AI chatbot ecosystem featuring:
-
-- AI Conversations
-- Authentication System
-- Conversation History
-- REST APIs
-- Responsive UI
-- Production Architecture
-
-**Tech:** React, TypeScript, Express.js, Prisma ORM, MySQL
-
----
-
-## 🦯 GuardianWalk – AI Smart Navigation System
-
-AI-powered assistive technology for visually impaired individuals.
-
-Features:
-
-- Real-time Obstacle Detection
-- Bluetooth Communication
-- Voice Assistance
-- Haptic Feedback
-- Embedded AI Processing
-
-**Tech:** YOLOv8, OpenCV, ESP32-CAM, Flask
-
----
-
-## 🥽 VR Car Customization & Virtual Test Drive
-
-Immersive automotive VR experience featuring:
-
-- Real-time Vehicle Customization
-- Interactive Showroom
-- Virtual Test Drive
-- XR Interactions
-- 3D Visualization
-
-**Tech:** Unity 3D, C#, XR Toolkit
-
----
-
-# 🏅 Certifications
+## 🏆 Certifications
 
 - Machine Learning Operations (MLOps) for Generative AI
 - Google Prompt Design in Vertex AI
@@ -230,31 +211,70 @@ Immersive automotive VR experience featuring:
 
 ---
 
-# 📈 GitHub Analytics
+## 📈 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joshua14134&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua14134&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joshua14134&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshua14134&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=joshua14134&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-# 🎯 2026 Goals
-
-- Secure a Software Engineering or AI Engineering role
-- Contribute to impactful Open Source Projects
-- Build large-scale AI-powered applications
-- Deepen expertise in System Design & Cloud Architecture
-- Pursue advanced studies in Artificial Intelligence
-
----
+## 📊 Contribution Activity
 
 <p align="center">
 
-### "Engineering intelligent solutions for real-world impact."
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshua14134&theme=tokyo-night"/>
 
 </p>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Generative AI
+- Cloud Architecture
+- System Design
+- Scalable Backend Systems
+- Advanced Computer Vision
+- AI Agent Development
+
+---
+
+## 🤝 Open To
+
+- Software Engineering Opportunities
+- AI Engineering Opportunities
+- Open Source Contributions
+- Full-Stack Development Projects
+- Computer Vision Projects
+- Research & Innovation Projects
+
+---
+
+## 🌐 Connect With Me
+
+📧 **Email:** joshuacolaco321@gmail.com
+
+💼 **LinkedIn:** www.linkedin.com/in/joshua-colaco-b8927325a
+
+💻 **GitHub:** github.com/joshua14134
+
+---
+
+<div align="center">
+
+### Engineering Intelligent Solutions For Real-World Impact
+
+Artificial Intelligence • Full-Stack Development • Computer Vision • Embedded Systems • Virtual Reality
+
+</div>
